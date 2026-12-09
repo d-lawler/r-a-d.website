@@ -11,10 +11,7 @@ module.exports = {
         'rad-light': '#ffffff',
       },
       fontFamily: {
-        display: ['"Helvetica Now Display"', 'system-ui', '-apple-system', 'sans-serif'],
-        text: ['"Helvetica Now Text"', 'system-ui', '-apple-system', 'sans-serif'],
-        micro: ['"Helvetica Now Micro"', 'system-ui', '-apple-system', 'sans-serif'],
-        sans: ['"Helvetica Now Text"', 'system-ui', '-apple-system', 'sans-serif'],
+        sans: ['"Neue Haas Display"', 'system-ui', '-apple-system', 'sans-serif'],
       },
       fontSize: {
         'xs': ['0.75rem', { lineHeight: '1.5' }],
